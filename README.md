@@ -47,10 +47,4 @@ The application helps a coffee shop in Addis Ababa manage daily customer orders,
 
 5. View the coffee shop report in the console.
 
-## Author
 
-Ruth Areda
-
-## Project
-
-BeXpert – JavaScript Fundamentals for Backend Development
